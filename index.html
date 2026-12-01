@@ -1,0 +1,1780 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adam Firmansyah | Official Personal Portfolio (@adamperspective_)</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            serif: ['"Playfair Display"', 'serif'],
+          },
+          colors: {
+            skybrand: {
+              50: '#F0F9FF',
+              100: '#E0F2FE',
+              200: '#BAE6FD',
+              300: '#7DD3FC',
+              400: '#38BDF8',
+              500: '#0EA5E9',
+              600: '#0284C7',
+              700: '#0369A1',
+              800: '#075985',
+              900: '#0C4A6E',
+              950: '#082F49',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom Sky-Blue Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F0F9FF;
+    }
+    .dark ::-webkit-scrollbar-track {
+      background: #082F49;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #7DD3FC;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #0EA5E9;
+    }
+
+    /* Running Text (Marquee) Animation */
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 28s linear infinite;
+    }
+    .marquee-wrapper:hover .marquee-track {
+      animation-play-state: paused;
+    }
+
+    /* Pure White & Sky Blue Glass Surfaces */
+    .surface-card {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid #BAE6FD;
+    }
+    .dark .surface-card {
+      background: rgba(12, 74, 110, 0.45);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+    }
+
+    /* Subtle Floating Animation */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    .animate-float {
+      animation: floatSlow 5s ease-in-out infinite;
+    }
+
+    /* Subtle Sky Blue Dot Pattern */
+    .sky-pattern {
+      background-image: radial-gradient(circle at 2px 2px, rgba(14, 165, 233, 0.14) 1.5px, transparent 0);
+      background-size: 20px 20px;
+    }
+  </style>
+</head>
+<body class="bg-white text-skybrand-900 dark:bg-skybrand-950 dark:text-white font-sans antialiased transition-colors duration-300 selection:bg-skybrand-400 selection:text-white overflow-x-hidden">
+
+  <!-- Toast Notification Container (Replaces alert()) -->
+  <div id="toast-container" class="fixed top-20 right-4 z-[100] flex flex-col gap-2 pointer-events-none max-w-sm w-full px-4 sm:px-0"></div>
+
+  <!-- Hidden File Inputs for Auto-Compressed Uploads -->
+  <input type="file" id="profile-photo-input" accept="image/*" class="hidden" />
+  <input type="file" id="cert-photo-input" accept="image/*" class="hidden" />
+
+  <!-- ===================================================================== -->
+  <!-- 2. RUNNING TEXT (MARQUEE) BAR PALING ATAS - BIRU MUDA & PUTIH -->
+  <!-- ===================================================================== -->
+  <div class="marquee-wrapper bg-gradient-to-r from-skybrand-500 via-skybrand-400 to-skybrand-500 text-white py-2.5 overflow-hidden relative z-50 select-none shadow-sm">
+    <div class="marquee-track text-xs sm:text-sm font-semibold tracking-wide">
+      <span class="mx-8 flex items-center gap-2.5">
+        <i class="fa-solid fa-star text-white"></i>
+        <span>Assalamu'alaikum Warohmatullahi Wabarakatuh, Selamat Datang Di Website Resmi Adam Firmansyah....</span>
+        <span class="opacity-75 mx-3">•</span>
+        <span>@adamperspective_ • Multimedia &amp; Graphic Designer</span>
+        <span class="opacity-75 mx-3">•</span>
+      </span>
+      <span class="mx-8 flex items-center gap-2.5">
+        <i class="fa-solid fa-star text-white"></i>
+        <span>Assalamu'alaikum Warohmatullahi Wabarakatuh, Selamat Datang Di Website Resmi Adam Firmansyah....</span>
+        <span class="opacity-75 mx-3">•</span>
+        <span>@adamperspective_ • Multimedia &amp; Graphic Designer</span>
+        <span class="opacity-75 mx-3">•</span>
+      </span>
+      <span class="mx-8 flex items-center gap-2.5">
+        <i class="fa-solid fa-star text-white"></i>
+        <span>Assalamu'alaikum Warohmatullahi Wabarakatuh, Selamat Datang Di Website Resmi Adam Firmansyah....</span>
+        <span class="opacity-75 mx-3">•</span>
+        <span>@adamperspective_ • Multimedia &amp; Graphic Designer</span>
+        <span class="opacity-75 mx-3">•</span>
+      </span>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 8. STICKY NAVIGATION & 1. MODE TERANG / GELAP SWITCH -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-white/95 dark:bg-skybrand-950/90 backdrop-blur-xl border-b border-skybrand-200 dark:border-skybrand-800 transition-colors duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Brand Logo -->
+        <a href="#beranda" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-skybrand-400 to-skybrand-600 flex items-center justify-center text-white font-serif font-bold text-lg shadow-md shadow-skybrand-400/30 group-hover:scale-105 transition-transform">
+            AF
+          </div>
+          <div>
+            <span class="block font-bold text-base sm:text-lg tracking-tight text-skybrand-900 dark:text-white leading-none">
+              Adam Firmansyah
+            </span>
+            <span class="text-xs font-semibold text-skybrand-600 dark:text-skybrand-300 tracking-wide">
+              @adamperspective_
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-1 xl:gap-1.5 text-sm font-semibold text-skybrand-800 dark:text-skybrand-100">
+          <a href="#beranda" class="px-3 py-2 rounded-xl hover:bg-skybrand-100 dark:hover:bg-skybrand-800/60 transition-colors">Beranda</a>
+          <a href="#tentang" class="px-3 py-2 rounded-xl hover:bg-skybrand-100 dark:hover:bg-skybrand-800/60 transition-colors">Tentang Saya</a>
+          <a href="#keahlian" class="px-3 py-2 rounded-xl hover:bg-skybrand-100 dark:hover:bg-skybrand-800/60 transition-colors">Skill</a>
+          <a href="#pendidikan" class="px-3 py-2 rounded-xl hover:bg-skybrand-100 dark:hover:bg-skybrand-800/60 transition-colors">Pendidikan</a>
+          <a href="#sertifikat" class="px-3 py-2 rounded-xl hover:bg-skybrand-100 dark:hover:bg-skybrand-800/60 transition-colors">Sertifikat (10)</a>
+          <a href="#aktivitas" class="px-3 py-2 rounded-xl hover:bg-skybrand-100 dark:hover:bg-skybrand-800/60 transition-colors">Aktivitas</a>
+          <a href="#motivasi" class="px-3 py-2 rounded-xl hover:bg-skybrand-100 dark:hover:bg-skybrand-800/60 transition-colors">Motivasi</a>
+          <a href="#apresiasi" class="px-3 py-2 rounded-xl hover:bg-skybrand-100 dark:hover:bg-skybrand-800/60 transition-colors">Apresiasi</a>
+        </nav>
+
+        <!-- Right Controls: Theme Toggle & Quick Connect -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <button id="theme-toggle" aria-label="Ganti Mode Terang atau Gelap" class="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-skybrand-100 dark:bg-skybrand-900 border border-skybrand-200 dark:border-skybrand-700 text-skybrand-800 dark:text-skybrand-200 hover:bg-skybrand-200/70 transition-all shadow-sm">
+            <i id="theme-icon" class="fa-solid fa-moon text-sm text-skybrand-600"></i>
+            <span id="theme-label" class="text-xs font-bold hidden sm:inline">Mode Gelap</span>
+          </button>
+
+          <button onclick="openConnectModal('whatsapp')" class="hidden md:inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-skybrand-500 hover:bg-skybrand-600 text-white text-xs font-bold shadow-md shadow-skybrand-500/25 transition-all">
+            <i class="fa-brands fa-whatsapp text-sm"></i>
+            <span>WhatsApp</span>
+          </button>
+
+          <!-- Mobile Hamburger -->
+          <button id="mobile-menu-btn" aria-label="Buka Menu" class="lg:hidden p-2.5 rounded-xl bg-skybrand-100 dark:bg-skybrand-900 text-skybrand-800 dark:text-skybrand-200 border border-skybrand-200 dark:border-skybrand-700">
+            <i class="fa-solid fa-bars text-lg"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Dropdown -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-skybrand-200 dark:border-skybrand-800 bg-white dark:bg-skybrand-950 px-4 pt-3 pb-5 space-y-1">
+      <a href="#beranda" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-skybrand-800 dark:text-skybrand-100 hover:bg-skybrand-100 dark:hover:bg-skybrand-900">Beranda</a>
+      <a href="#tentang" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-skybrand-800 dark:text-skybrand-100 hover:bg-skybrand-100 dark:hover:bg-skybrand-900">Tentang Saya</a>
+      <a href="#keahlian" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-skybrand-800 dark:text-skybrand-100 hover:bg-skybrand-100 dark:hover:bg-skybrand-900">8 Keahlian Utama</a>
+      <a href="#pendidikan" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-skybrand-800 dark:text-skybrand-100 hover:bg-skybrand-100 dark:hover:bg-skybrand-900">Pendidikan &amp; 6 Thn Organisasi</a>
+      <a href="#sertifikat" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-skybrand-800 dark:text-skybrand-100 hover:bg-skybrand-100 dark:hover:bg-skybrand-900">Galeri 10 Sertifikat</a>
+      <a href="#aktivitas" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-skybrand-800 dark:text-skybrand-100 hover:bg-skybrand-100 dark:hover:bg-skybrand-900">Ikuti Aktivitas Medsos</a>
+      <a href="#motivasi" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-skybrand-800 dark:text-skybrand-100 hover:bg-skybrand-100 dark:hover:bg-skybrand-900">Kata-Kata Motivasi</a>
+      <a href="#apresiasi" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-skybrand-800 dark:text-skybrand-100 hover:bg-skybrand-100 dark:hover:bg-skybrand-900">Kritik, Saran &amp; Apresiasi</a>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 8. DASHBOARD ELEGAN & 7. FOTO PRIBADI (HERO SECTION) -->
+  <!-- ===================================================================== -->
+  <section id="beranda" class="relative pt-10 pb-16 sm:pt-16 sm:pb-24 bg-gradient-to-b from-skybrand-50 via-white to-white dark:from-skybrand-900/40 dark:via-skybrand-950 dark:to-skybrand-950 overflow-hidden">
+    <div class="absolute inset-0 sky-pattern opacity-70 pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Left Column: Greeting, Headline & Social Connect Buttons -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-skybrand-100 dark:bg-skybrand-900/80 border border-skybrand-300 dark:border-skybrand-700 text-skybrand-700 dark:text-skybrand-200 text-xs sm:text-sm font-bold shadow-xs">
+            <span class="w-2 h-2 rounded-full bg-skybrand-500 animate-ping"></span>
+            <span>Official Personal Portfolio • Sukabumi, Jawa Barat</span>
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-skybrand-900 dark:text-white leading-tight">
+            Adam <span class="text-skybrand-500 dark:text-skybrand-300">Firmansyah</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-skybrand-800/85 dark:text-skybrand-100/90 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            Alumni <strong class="text-skybrand-900 dark:text-white">SMK Informatika CBI (Multimedia)</strong> dengan dedikasi pada <span class="text-skybrand-600 dark:text-skybrand-300 font-bold">Graphic Design, Fotografi, Public Speaking</span>, serta 6 tahun pengalaman aktif berorganisasi dan pembinaan karakter.
+          </p>
+
+          <!-- Primary CTA Buttons -->
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-1">
+            <a href="#sertifikat" class="px-6 py-3.5 rounded-2xl bg-skybrand-500 hover:bg-skybrand-600 text-white font-bold text-sm shadow-lg shadow-skybrand-500/25 hover:-translate-y-0.5 transition-all flex items-center gap-2">
+              <i class="fa-solid fa-award"></i>
+              <span>Lihat 10 Sertifikat Resmi</span>
+            </a>
+            <a href="#aktivitas" class="px-6 py-3.5 rounded-2xl bg-white dark:bg-skybrand-900 text-skybrand-700 dark:text-skybrand-200 border-2 border-skybrand-300 dark:border-skybrand-700 hover:bg-skybrand-50 font-bold text-sm transition-all flex items-center gap-2">
+              <i class="fa-solid fa-share-nodes text-skybrand-500"></i>
+              <span>Ikuti Media Sosial</span>
+            </a>
+          </div>
+
+          <!-- 3, 4, 5, 6: Direct Connect Pills (WA, Instagram, TikTok, E-mail) -->
+          <div class="pt-3 flex flex-wrap items-center justify-center lg:justify-start gap-2.5">
+            <button onclick="openConnectModal('whatsapp')" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-skybrand-100 hover:bg-skybrand-500 text-skybrand-800 hover:text-white dark:bg-skybrand-900 dark:text-skybrand-200 dark:hover:bg-skybrand-500 dark:hover:text-white border border-skybrand-200 dark:border-skybrand-700 text-xs font-bold transition-all">
+              <i class="fa-brands fa-whatsapp text-sm"></i>
+              <span>0812-8297-7290</span>
+            </button>
+            <button onclick="openConnectModal('instagram')" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-skybrand-100 hover:bg-skybrand-500 text-skybrand-800 hover:text-white dark:bg-skybrand-900 dark:text-skybrand-200 dark:hover:bg-skybrand-500 dark:hover:text-white border border-skybrand-200 dark:border-skybrand-700 text-xs font-bold transition-all">
+              <i class="fa-brands fa-instagram text-sm"></i>
+              <span>@adamperspective_</span>
+            </button>
+            <button onclick="openConnectModal('tiktok')" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-skybrand-100 hover:bg-skybrand-500 text-skybrand-800 hover:text-white dark:bg-skybrand-900 dark:text-skybrand-200 dark:hover:bg-skybrand-500 dark:hover:text-white border border-skybrand-200 dark:border-skybrand-700 text-xs font-bold transition-all">
+              <i class="fa-brands fa-tiktok text-sm"></i>
+              <span>@adamperspective_</span>
+            </button>
+            <button onclick="openConnectModal('email')" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-skybrand-100 hover:bg-skybrand-500 text-skybrand-800 hover:text-white dark:bg-skybrand-900 dark:text-skybrand-200 dark:hover:bg-skybrand-500 dark:hover:text-white border border-skybrand-200 dark:border-skybrand-700 text-xs font-bold transition-all">
+              <i class="fa-solid fa-envelope text-sm"></i>
+              <span>E-mail Resmi</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Column: 7. Personal Photo Frame with Auto-Compress Upload -->
+        <div class="lg:col-span-5 flex flex-col items-center">
+          <div class="relative group w-64 h-64 sm:w-80 sm:h-80 animate-float">
+            <!-- Soft Sky Blue Aura -->
+            <div class="absolute -inset-3 rounded-[2.2rem] bg-skybrand-300/40 dark:bg-skybrand-400/20 blur-xl"></div>
+            
+            <div class="relative w-full h-full rounded-[2rem] p-2.5 bg-gradient-to-br from-skybrand-300 via-white to-skybrand-500 shadow-xl shadow-skybrand-500/20">
+              <div class="w-full h-full rounded-[1.5rem] overflow-hidden bg-skybrand-100 dark:bg-skybrand-900 relative flex items-center justify-center">
+                <!-- Default Clean Sky-Blue & White Editorial Avatar + User Upload Container -->
+                <div id="hero-photo-container" class="w-full h-full">
+                  <svg viewBox="0 0 400 400" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                      <linearGradient id="skyHeroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#E0F2FE"/>
+                        <stop offset="55%" stop-color="#7DD3FC"/>
+                        <stop offset="100%" stop-color="#0EA5E9"/>
+                      </linearGradient>
+                    </defs>
+                    <rect width="400" height="400" fill="url(#skyHeroGrad)"/>
+                    <circle cx="200" cy="180" r="145" fill="none" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="2" stroke-dasharray="8 6"/>
+                    <circle cx="200" cy="180" r="112" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.5"/>
+                    <!-- Formal Blazer Silhouette in Deep Sky Blue -->
+                    <path d="M75 400 C85 305, 135 280, 200 280 C265 280, 315 305, 325 400 Z" fill="#0369A1"/>
+                    <!-- Pure White Shirt & Sky Blue Tie -->
+                    <polygon points="175,280 200,342 225,280" fill="#FFFFFF"/>
+                    <polygon points="193,292 207,292 204,355 200,365 196,355" fill="#38BDF8"/>
+                    <!-- Neck & Face -->
+                    <rect x="180" y="232" width="40" height="55" rx="16" fill="#F1C2A3"/>
+                    <ellipse cx="200" cy="182" rx="56" ry="68" fill="#F7CCB0"/>
+                    <!-- Hair -->
+                    <path d="M144 170 C142 115, 172 95, 205 98 C242 100, 260 125, 256 170 C252 142, 232 132, 200 132 C168 132, 150 144, 144 170 Z" fill="#0C4A6E"/>
+                    <!-- Facial Expression -->
+                    <path d="M170 165 Q180 160 190 165" stroke="#0C4A6E" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    <path d="M210 165 Q220 160 230 165" stroke="#0C4A6E" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    <circle cx="180" cy="176" r="4" fill="#0C4A6E"/>
+                    <circle cx="220" cy="176" r="4" fill="#0C4A6E"/>
+                    <path d="M200 178 L196 198 L204 198" stroke="#D49A7A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                    <path d="M184 214 Q200 226 216 214" stroke="#0369A1" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    <!-- White Pill Badge -->
+                    <rect x="104" y="352" width="192" height="28" rx="14" fill="#FFFFFF"/>
+                    <text x="200" y="370" text-anchor="middle" fill="#0284C7" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="800" letter-spacing="1.2">@ADAMPERSPECTIVE_</text>
+                  </svg>
+                </div>
+
+                <!-- Upload Personal Photo Button -->
+                <button onclick="triggerProfileUpload()" class="absolute bottom-3 right-3 px-3.5 py-2 rounded-xl bg-white/95 hover:bg-skybrand-500 text-skybrand-700 hover:text-white text-xs font-bold shadow-md border border-skybrand-200 flex items-center gap-2 transition-all">
+                  <i class="fa-solid fa-camera"></i>
+                  <span>Unggah Foto Pribadi</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Floating Achievement Pill (Pure White & Sky Blue) -->
+            <div class="absolute -bottom-4 -left-4 sm:-left-6 surface-card px-4 py-2.5 rounded-2xl shadow-lg flex items-center gap-3">
+              <div class="w-9 h-9 rounded-xl bg-skybrand-500 text-white flex items-center justify-center shadow-xs">
+                <i class="fa-solid fa-trophy"></i>
+              </div>
+              <div>
+                <p class="text-[11px] text-skybrand-600 dark:text-skybrand-300 font-semibold">Predikat UJIKOM</p>
+                <p class="text-xs font-extrabold text-skybrand-900 dark:text-white">Juara Umum &amp; Sangat Kompeten</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8. Dashboard Summary Statistics Cards -->
+      <div class="mt-14 sm:mt-20 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+        <div class="surface-card p-5 sm:p-6 rounded-2xl shadow-xs hover:shadow-md hover:border-skybrand-400 transition-all group">
+          <div class="flex items-center justify-between mb-3">
+            <span class="w-10 h-10 rounded-xl bg-skybrand-100 dark:bg-skybrand-800 text-skybrand-600 dark:text-skybrand-300 flex items-center justify-center text-lg group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-certificate"></i>
+            </span>
+            <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-skybrand-100 dark:bg-skybrand-800 text-skybrand-700 dark:text-skybrand-200">Resmi</span>
+          </div>
+          <h3 class="text-2xl sm:text-3xl font-extrabold text-skybrand-900 dark:text-white">10 Dokumen</h3>
+          <p class="text-xs sm:text-sm text-skybrand-700/80 dark:text-skybrand-200/80 mt-1">Sertifikat &amp; Piagam Penghargaan</p>
+        </div>
+
+        <div class="surface-card p-5 sm:p-6 rounded-2xl shadow-xs hover:shadow-md hover:border-skybrand-400 transition-all group">
+          <div class="flex items-center justify-between mb-3">
+            <span class="w-10 h-10 rounded-xl bg-skybrand-100 dark:bg-skybrand-800 text-skybrand-600 dark:text-skybrand-300 flex items-center justify-center text-lg group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-users-gear"></i>
+            </span>
+            <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-skybrand-100 dark:bg-skybrand-800 text-skybrand-700 dark:text-skybrand-200">Aktif</span>
+          </div>
+          <h3 class="text-2xl sm:text-3xl font-extrabold text-skybrand-900 dark:text-white">6 Tahun</h3>
+          <p class="text-xs sm:text-sm text-skybrand-700/80 dark:text-skybrand-200/80 mt-1">Pengalaman Organisasi &amp; Ekskul</p>
+        </div>
+
+        <div class="surface-card p-5 sm:p-6 rounded-2xl shadow-xs hover:shadow-md hover:border-skybrand-400 transition-all group">
+          <div class="flex items-center justify-between mb-3">
+            <span class="w-10 h-10 rounded-xl bg-skybrand-100 dark:bg-skybrand-800 text-skybrand-600 dark:text-skybrand-300 flex items-center justify-center text-lg group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-layer-group"></i>
+            </span>
+            <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-skybrand-100 dark:bg-skybrand-800 text-skybrand-700 dark:text-skybrand-200">Kompeten</span>
+          </div>
+          <h3 class="text-2xl sm:text-3xl font-extrabold text-skybrand-900 dark:text-white">8 Keahlian</h3>
+          <p class="text-xs sm:text-sm text-skybrand-700/80 dark:text-skybrand-200/80 mt-1">Kreatif, Publik &amp; Karakter</p>
+        </div>
+
+        <div class="surface-card p-5 sm:p-6 rounded-2xl shadow-xs hover:shadow-md hover:border-skybrand-400 transition-all group">
+          <div class="flex items-center justify-between mb-3">
+            <span class="w-10 h-10 rounded-xl bg-skybrand-500 text-white flex items-center justify-center text-lg group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-medal"></i>
+            </span>
+            <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-skybrand-500 text-white">2023–2024</span>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-extrabold text-skybrand-900 dark:text-white leading-tight">Sangat Kompeten</h3>
+          <p class="text-xs sm:text-sm text-skybrand-700/80 dark:text-skybrand-200/80 mt-1">Juara Umum UJIKOM SMK CBI</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 15. CERITAKAN TENTANG SAYA (ABOUT ME SECTION) -->
+  <!-- ===================================================================== -->
+  <section id="tentang" class="py-16 sm:py-24 bg-white dark:bg-skybrand-950 border-t border-skybrand-100 dark:border-skybrand-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        
+        <!-- Left Photo & Identity Card -->
+        <div class="lg:col-span-5">
+          <div class="surface-card p-6 rounded-3xl shadow-sm space-y-5">
+            <div class="aspect-[3/4] w-full max-w-sm mx-auto rounded-2xl overflow-hidden bg-skybrand-100 dark:bg-skybrand-900 relative border border-skybrand-200 dark:border-skybrand-800">
+              <div id="about-photo-container" class="w-full h-full">
+                <svg viewBox="0 0 600 450" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="skyStudioGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#E0F2FE"/>
+                      <stop offset="50%" stop-color="#7DD3FC"/>
+                      <stop offset="100%" stop-color="#0284C7"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="600" height="450" fill="url(#skyStudioGrad)"/>
+                  <circle cx="480" cy="90" r="140" fill="#FFFFFF" fill-opacity="0.22"/>
+                  <circle cx="110" cy="380" r="160" fill="#FFFFFF" fill-opacity="0.18"/>
+                  <!-- Camera & Perspective Visual Motif in White & Sky Blue -->
+                  <rect x="175" y="130" width="250" height="165" rx="28" fill="rgba(255,255,255,0.28)" stroke="#FFFFFF" stroke-width="3"/>
+                  <rect x="245" y="106" width="110" height="24" rx="8" fill="#FFFFFF"/>
+                  <circle cx="300" cy="212" r="54" fill="#0369A1" stroke="#FFFFFF" stroke-width="5"/>
+                  <circle cx="300" cy="212" r="32" fill="#38BDF8" stroke="#FFFFFF" stroke-width="2.5"/>
+                  <circle cx="312" cy="200" r="9" fill="#FFFFFF" fill-opacity="0.85"/>
+                  <text x="300" y="345" text-anchor="middle" fill="#FFFFFF" font-family="Playfair Display, serif" font-size="24" font-weight="700">Adam Perspective</text>
+                  <text x="300" y="372" text-anchor="middle" fill="#E0F2FE" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" letter-spacing="2">MULTIMEDIA • VISUAL • LEADERSHIP</text>
+                </svg>
+              </div>
+              <button onclick="triggerProfileUpload()" class="absolute top-3 right-3 px-3 py-1.5 rounded-xl bg-white/95 hover:bg-skybrand-500 text-skybrand-700 hover:text-white text-xs font-bold shadow-sm transition-colors">
+                <i class="fa-solid fa-image mr-1"></i> Ganti Foto
+              </button>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3 text-xs">
+              <div class="p-3.5 rounded-2xl bg-skybrand-50 dark:bg-skybrand-900/80 border border-skybrand-100 dark:border-skybrand-800">
+                <span class="text-skybrand-600 dark:text-skybrand-300 block font-medium">Nama Lengkap</span>
+                <strong class="text-skybrand-900 dark:text-white text-sm">Adam Firmansyah</strong>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-skybrand-50 dark:bg-skybrand-900/80 border border-skybrand-100 dark:border-skybrand-800">
+                <span class="text-skybrand-600 dark:text-skybrand-300 block font-medium">Domisili</span>
+                <strong class="text-skybrand-900 dark:text-white text-sm">Sukabumi, Jawa Barat</strong>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-skybrand-50 dark:bg-skybrand-900/80 border border-skybrand-100 dark:border-skybrand-800">
+                <span class="text-skybrand-600 dark:text-skybrand-300 block font-medium">Pendidikan</span>
+                <strong class="text-skybrand-900 dark:text-white text-sm">SMK Informatika CBI</strong>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-skybrand-50 dark:bg-skybrand-900/80 border border-skybrand-100 dark:border-skybrand-800">
+                <span class="text-skybrand-600 dark:text-skybrand-300 block font-medium">Media Sosial</span>
+                <strong class="text-skybrand-600 dark:text-skybrand-300 text-sm">@adamperspective_</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Narrative: Ceritakan Tentang Saya -->
+        <div class="lg:col-span-7 space-y-6">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-skybrand-100 dark:bg-skybrand-900 text-skybrand-700 dark:text-skybrand-300 text-xs font-bold uppercase tracking-widest">
+              Profil &amp; Kepribadian
+            </span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-skybrand-900 dark:text-white mt-3">
+              Cerita Tentang Saya
+            </h2>
+          </div>
+
+          <div class="space-y-4 text-skybrand-800/90 dark:text-skybrand-100/90 leading-relaxed text-sm sm:text-base">
+            <p>
+              Assalamu'alaikum Warohmatullahi Wabarakatuh. Saya <strong class="text-skybrand-900 dark:text-white">Adam Firmansyah</strong>, seorang kreator muda dan alumni <strong class="text-skybrand-900 dark:text-white">SMK Informatika CBI</strong> kejuruan bidang <strong class="text-skybrand-600 dark:text-skybrand-300">Multimedia</strong> yang memiliki dedikasi tinggi pada dunia desain grafis, fotografi, komunikasi publik, serta pengembangan organisasi.
+            </p>
+            <p>
+              Melalui identitas kreatif <strong class="text-skybrand-600 dark:text-skybrand-300">@adamperspective_</strong>, saya memandang setiap sudut pandang visual sebagai medium untuk menghadirkan karya yang bersih, komunikatif, dan bernilai. Pengalaman Praktek Kerja Lapangan (PKL) di <em>NET Fotografi Sukabumi</em> dengan hasil <strong>"Sangat Baik"</strong>, sertifikasi kompetensi <strong>"Sangat Kompeten"</strong> pada bidang Desain Grafis, serta penghargaan <strong>Juara Umum UJIKOM</strong> menjadi bukti komitmen saya terhadap kualitas kerja.
+            </p>
+            <p>
+              Di samping keahlian multimedia, karakter saya ditempa selama <strong class="text-skybrand-900 dark:text-white">6 tahun aktif berorganisasi dan mengikuti kegiatan ekstrakurikuler</strong>, termasuk seni beladiri <em>Keluarga Besar Padjadjaran Cimande</em> (Sabuk Kuning — Predikat Wira Putra). Kombinasi kemampuan <em>public speaking</em>, administrasi, kerja sama tim, dan <em>good attitude</em> menjadikan saya pribadi yang siap berkontribusi positif dalam setiap peluang kolaborasi.
+            </p>
+          </div>
+
+          <div class="pt-2 flex flex-wrap gap-2.5">
+            <span class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-skybrand-100 dark:bg-skybrand-900 text-skybrand-800 dark:text-skybrand-200 text-xs font-bold border border-skybrand-200 dark:border-skybrand-700">
+              <i class="fa-solid fa-circle-check text-skybrand-500"></i>
+              <span>Disiplin &amp; Good Attitude</span>
+            </span>
+            <span class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-skybrand-100 dark:bg-skybrand-900 text-skybrand-800 dark:text-skybrand-200 text-xs font-bold border border-skybrand-200 dark:border-skybrand-700">
+              <i class="fa-solid fa-circle-check text-skybrand-500"></i>
+              <span>Kreatif &amp; Komunikatif</span>
+            </span>
+            <span class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-skybrand-100 dark:bg-skybrand-900 text-skybrand-800 dark:text-skybrand-200 text-xs font-bold border border-skybrand-200 dark:border-skybrand-700">
+              <i class="fa-solid fa-circle-check text-skybrand-500"></i>
+              <span>6 Tahun Jiwa Kepemimpinan</span>
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 10. BAGIAN SKILL LENGKAP (8 SKILLS) - BIRU MUDA & PUTIH -->
+  <!-- ===================================================================== -->
+  <section id="keahlian" class="py-16 sm:py-24 bg-skybrand-50/80 dark:bg-skybrand-900/30 border-t border-skybrand-100 dark:border-skybrand-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+        <span class="inline-block px-3 py-1 rounded-full bg-white dark:bg-skybrand-900 text-skybrand-600 dark:text-skybrand-300 border border-skybrand-200 dark:border-skybrand-700 text-xs font-bold uppercase tracking-widest">
+          Kompetensi &amp; Kapabilitas
+        </span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-skybrand-900 dark:text-white mt-3">
+          8 Keahlian Utama &amp; Karakter Kerja
+        </h2>
+        <p class="text-sm sm:text-base text-skybrand-700/85 dark:text-skybrand-200/80 mt-3">
+          Perpaduan keahlian teknis multimedia, administrasi perkantoran, seni beladiri, dan etika kerja profesional.
+        </p>
+      </div>
+
+      <div id="skills-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <!-- Rendered dynamically by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 12. LATAR BELAKANG PENDIDIKAN & 6 TAHUN PENGALAMAN ORGANISASI -->
+  <!-- ===================================================================== -->
+  <section id="pendidikan" class="py-16 sm:py-24 bg-white dark:bg-skybrand-950 border-t border-skybrand-100 dark:border-skybrand-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="inline-block px-3 py-1 rounded-full bg-skybrand-100 dark:bg-skybrand-900 text-skybrand-700 dark:text-skybrand-300 text-xs font-bold uppercase tracking-widest">
+          Rekam Jejak &amp; Dedikasi
+        </span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-skybrand-900 dark:text-white mt-3">
+          Pendidikan &amp; 6 Tahun Pengalaman Organisasi
+        </h2>
+        <p class="text-sm sm:text-base text-skybrand-700/85 dark:text-skybrand-200/80 mt-3">
+          Latar belakang kejuruan bidang Multimedia serta kiprah aktif dalam organisasi, kepanitiaan, dan ekstrakurikuler.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10">
+        
+        <!-- Column 1: Latar Belakang Pendidikan -->
+        <div class="surface-card p-6 sm:p-8 rounded-3xl shadow-xs">
+          <div class="flex items-center gap-3.5 mb-7">
+            <div class="w-12 h-12 rounded-2xl bg-skybrand-500 text-white flex items-center justify-center text-xl shadow-md shadow-skybrand-500/20">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-skybrand-900 dark:text-white">Latar Belakang Pendidikan</h3>
+              <p class="text-xs text-skybrand-600 dark:text-skybrand-300 font-semibold">Kejuruan Bidang Multimedia &amp; Praktik Industri</p>
+            </div>
+          </div>
+
+          <div class="relative pl-6 border-l-2 border-skybrand-300 dark:border-skybrand-700 space-y-8">
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-skybrand-500 ring-4 ring-white dark:ring-skybrand-950"></span>
+              <span class="inline-block px-3 py-1 rounded-full bg-skybrand-100 dark:bg-skybrand-900 text-skybrand-700 dark:text-skybrand-200 text-xs font-bold mb-2">
+                Kejuruan Bidang MultiMedia
+              </span>
+              <h4 class="text-lg font-bold text-skybrand-900 dark:text-white">SMK Informatika CBI (Sukabumi)</h4>
+              <p class="text-sm text-skybrand-800/85 dark:text-skybrand-100/85 mt-2 leading-relaxed">
+                Menempuh pendidikan kejuruan bidang <strong>MultiMedia</strong> dengan fokus pada Desain Grafis, Fotografi, Produksi Visual, dan Teknologi Informasi. Berhasil meraih penghargaan <strong>Juara Umum UJIKOM</strong> Tahun Pelajaran 2023–2024 serta sertifikasi <strong>Sangat Kompeten</strong> bidang Graphic Designer.
+              </p>
+            </div>
+
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-skybrand-400 ring-4 ring-white dark:ring-skybrand-950"></span>
+              <span class="inline-block px-3 py-1 rounded-full bg-skybrand-100 dark:bg-skybrand-900 text-skybrand-700 dark:text-skybrand-200 text-xs font-bold mb-2">
+                Praktek Kerja Lapangan (PKL) • 2023
+              </span>
+              <h4 class="text-lg font-bold text-skybrand-900 dark:text-white">NET FOTOGRAFI Sukabumi</h4>
+              <p class="text-sm text-skybrand-800/85 dark:text-skybrand-100/85 mt-2 leading-relaxed">
+                Menyelesaikan Praktek Kerja Lapangan selama 2 bulan di dunia industri fotografi dengan hasil <strong>"SANGAT BAIK"</strong> serta lulus Ujian Sidang PKL dengan predikat <strong>"SANGAT MEMUASKAN"</strong>.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Column 2: 6 Tahun Pengalaman Organisasi & Ekstrakurikuler -->
+        <div class="surface-card p-6 sm:p-8 rounded-3xl shadow-xs">
+          <div class="flex items-center gap-3.5 mb-7">
+            <div class="w-12 h-12 rounded-2xl bg-skybrand-500 text-white flex items-center justify-center text-xl shadow-md shadow-skybrand-500/20">
+              <i class="fa-solid fa-sitemap"></i>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-skybrand-900 dark:text-white">6 Tahun Organisasi &amp; Ekstrakurikuler</h3>
+              <p class="text-xs text-skybrand-600 dark:text-skybrand-300 font-semibold">Kepemimpinan, Event Sekolah &amp; Seni Beladiri</p>
+            </div>
+          </div>
+
+          <div class="relative pl-6 border-l-2 border-skybrand-300 dark:border-skybrand-700 space-y-8">
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-skybrand-500 ring-4 ring-white dark:ring-skybrand-950"></span>
+              <span class="inline-block px-3 py-1 rounded-full bg-skybrand-100 dark:bg-skybrand-900 text-skybrand-700 dark:text-skybrand-200 text-xs font-bold mb-2">
+                6 Tahun Pengalaman Berorganisasi
+              </span>
+              <h4 class="text-lg font-bold text-skybrand-900 dark:text-white">Kepengurusan Organisasi &amp; Panitia Event</h4>
+              <p class="text-sm text-skybrand-800/85 dark:text-skybrand-100/85 mt-2 leading-relaxed">
+                Aktif selama 6 tahun dalam berbagai organisasi kesiswaan dan kegiatan ekstrakurikuler. Terlibat dalam manajemen tim, administrasi, publikasi kreatif, dan berkontribusi dalam kesuksesan acara <strong>Festival on December (FESTOND) 2023</strong>.
+              </p>
+            </div>
+
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-skybrand-400 ring-4 ring-white dark:ring-skybrand-950"></span>
+              <span class="inline-block px-3 py-1 rounded-full bg-skybrand-100 dark:bg-skybrand-900 text-skybrand-700 dark:text-skybrand-200 text-xs font-bold mb-2">
+                Ekstrakurikuler Beladiri • Sejak 2018
+              </span>
+              <h4 class="text-lg font-bold text-skybrand-900 dark:text-white">Keluarga Besar Padjadjaran Cimande</h4>
+              <p class="text-sm text-skybrand-800/85 dark:text-skybrand-100/85 mt-2 leading-relaxed">
+                Berlatih disiplin mental dan fisik melalui ekstrakurikuler beladiri Keluarga Besar Padjadjaran Cimande Cabang Sukabumi hingga menyandang tingkatan <strong>Sabuk Kuning dengan predikat Wira Putra</strong>.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 11. GALERI LENGKAP 10 SERTIFIKAT & PIAGAM PENGHARGAAN -->
+  <!-- ===================================================================== -->
+  <section id="sertifikat" class="py-16 sm:py-24 bg-skybrand-50/80 dark:bg-skybrand-900/30 border-t border-skybrand-100 dark:border-skybrand-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="inline-block px-3 py-1 rounded-full bg-white dark:bg-skybrand-900 text-skybrand-600 dark:text-skybrand-300 border border-skybrand-200 dark:border-skybrand-700 text-xs font-bold uppercase tracking-widest">
+          Arsip Prestasi &amp; Kompetensi
+        </span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-skybrand-900 dark:text-white mt-3">
+          Sertifikat &amp; Piagam Penghargaan (10 Dokumen)
+        </h2>
+        <p class="text-sm sm:text-base text-skybrand-700/85 dark:text-skybrand-200/80 mt-3">
+          Klik tombol <strong>Unggah Foto Sertifikat</strong> pada setiap kartu untuk melampirkan foto fisik sertifikat (otomatis dikompres ke ~150 KB agar ringan dan langsung tersimpan).
+        </p>
+      </div>
+
+      <!-- Filter Buttons (Exclusive Sky Blue & White) -->
+      <div id="cert-filters" class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-10">
+        <button data-filter="all" class="cert-filter-btn active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-skybrand-500 text-white shadow-sm transition-all">
+          Semua (10)
+        </button>
+        <button data-filter="kompetensi" class="cert-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-skybrand-900 text-skybrand-700 dark:text-skybrand-200 border border-skybrand-200 dark:border-skybrand-700 hover:bg-skybrand-100 transition-all">
+          Kompetensi &amp; Prestasi (2)
+        </button>
+        <button data-filter="pkl" class="cert-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-skybrand-900 text-skybrand-700 dark:text-skybrand-200 border border-skybrand-200 dark:border-skybrand-700 hover:bg-skybrand-100 transition-all">
+          PKL &amp; Workshop (4)
+        </button>
+        <button data-filter="webinar" class="cert-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-skybrand-900 text-skybrand-700 dark:text-skybrand-200 border border-skybrand-200 dark:border-skybrand-700 hover:bg-skybrand-100 transition-all">
+          Webinar &amp; Ekstrakurikuler (4)
+        </button>
+      </div>
+
+      <!-- Certificates Grid -->
+      <div id="certificates-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 13, 3, 4, 5, 6. IKUTI AKTIVITAS SAYA & KONEKSI LANGSUNG MEDSOS -->
+  <!-- ===================================================================== -->
+  <section id="aktivitas" class="py-16 sm:py-24 bg-white dark:bg-skybrand-950 border-t border-skybrand-100 dark:border-skybrand-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="inline-block px-3 py-1 rounded-full bg-skybrand-100 dark:bg-skybrand-900 text-skybrand-700 dark:text-skybrand-300 text-xs font-bold uppercase tracking-widest">
+          Media Sosial &amp; Kontak Resmi
+        </span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-skybrand-900 dark:text-white mt-3">
+          Ikuti Aktivitas Saya di Media Sosial
+        </h2>
+        <p class="text-sm sm:text-base text-skybrand-700/85 dark:text-skybrand-200/80 mt-3">
+          Terhubung langsung dengan akun resmi <strong>@adamperspective_</strong> untuk mengikuti karya fotografi, desain visual, dan kegiatan terbaru saya.
+        </p>
+      </div>
+
+      <!-- Highlight Activity Cards Connected to Instagram & TikTok -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+        <a href="https://www.instagram.com/adamperspective_/" target="_blank" rel="noopener noreferrer" class="group surface-card p-6 rounded-3xl shadow-xs hover:shadow-lg hover:-translate-y-1 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="w-12 h-12 rounded-2xl bg-skybrand-500 text-white flex items-center justify-center text-xl">
+                <i class="fa-solid fa-camera"></i>
+              </span>
+              <span class="px-3 py-1 rounded-full bg-skybrand-100 dark:bg-skybrand-800 text-skybrand-700 dark:text-skybrand-200 text-xs font-bold">
+                Instagram Feed
+              </span>
+            </div>
+            <h3 class="text-lg font-bold text-skybrand-900 dark:text-white">Fotografi &amp; Perspektif Visual</h3>
+            <p class="text-xs sm:text-sm text-skybrand-700/85 dark:text-skybrand-200/80 mt-2 leading-relaxed">
+              Eksplorasi sudut pandang kamera, dokumentasi momen bermakna, dan kurasi visual di <strong>@adamperspective_</strong>.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-skybrand-100 dark:border-skybrand-800 flex items-center justify-between text-xs font-bold text-skybrand-600 dark:text-skybrand-300">
+            <span>Buka Instagram @adamperspective_</span>
+            <i class="fa-solid fa-arrow-up-right-from-square group-hover:translate-x-1 transition-transform"></i>
+          </div>
+        </a>
+
+        <a href="https://www.tiktok.com/@adamperspective_" target="_blank" rel="noopener noreferrer" class="group surface-card p-6 rounded-3xl shadow-xs hover:shadow-lg hover:-translate-y-1 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="w-12 h-12 rounded-2xl bg-skybrand-500 text-white flex items-center justify-center text-xl">
+                <i class="fa-solid fa-clapperboard"></i>
+              </span>
+              <span class="px-3 py-1 rounded-full bg-skybrand-100 dark:bg-skybrand-800 text-skybrand-700 dark:text-skybrand-200 text-xs font-bold">
+                TikTok Reels
+              </span>
+            </div>
+            <h3 class="text-lg font-bold text-skybrand-900 dark:text-white">Desain Grafis &amp; Konten Kreatif</h3>
+            <p class="text-xs sm:text-sm text-skybrand-700/85 dark:text-skybrand-200/80 mt-2 leading-relaxed">
+              Video pendek kreatif, proses berkarya multimedia, dan cerita visual harian melalui TikTok <strong>@adamperspective_</strong>.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-skybrand-100 dark:border-skybrand-800 flex items-center justify-between text-xs font-bold text-skybrand-600 dark:text-skybrand-300">
+            <span>Buka TikTok @adamperspective_</span>
+            <i class="fa-solid fa-arrow-up-right-from-square group-hover:translate-x-1 transition-transform"></i>
+          </div>
+        </a>
+
+        <a href="https://www.instagram.com/adamperspective_/" target="_blank" rel="noopener noreferrer" class="group surface-card p-6 rounded-3xl shadow-xs hover:shadow-lg hover:-translate-y-1 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="w-12 h-12 rounded-2xl bg-skybrand-500 text-white flex items-center justify-center text-xl">
+                <i class="fa-solid fa-people-arrows"></i>
+              </span>
+              <span class="px-3 py-1 rounded-full bg-skybrand-100 dark:bg-skybrand-800 text-skybrand-700 dark:text-skybrand-200 text-xs font-bold">
+                Highlights
+              </span>
+            </div>
+            <h3 class="text-lg font-bold text-skybrand-900 dark:text-white">Kegiatan Organisasi &amp; Pengembangan Diri</h3>
+            <p class="text-xs sm:text-sm text-skybrand-700/85 dark:text-skybrand-200/80 mt-2 leading-relaxed">
+              Dokumentasi partisipasi acara, seminar karier, dan aktivitas komunitas positif yang saya ikuti.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-skybrand-100 dark:border-skybrand-800 flex items-center justify-between text-xs font-bold text-skybrand-600 dark:text-skybrand-300">
+            <span>Lihat Sorotan Aktivitas</span>
+            <i class="fa-solid fa-arrow-up-right-from-square group-hover:translate-x-1 transition-transform"></i>
+          </div>
+        </a>
+      </div>
+
+      <!-- 4 Official Social & Direct Contact Channels Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <!-- WhatsApp -->
+        <div class="surface-card p-6 rounded-3xl flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-skybrand-100 dark:bg-skybrand-800 text-skybrand-600 dark:text-skybrand-300 flex items-center justify-center text-2xl mb-4">
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-skybrand-500">WhatsApp Resmi</span>
+            <h4 class="text-lg font-extrabold text-skybrand-900 dark:text-white mt-1">0812-8297-7290</h4>
+            <p class="text-xs text-skybrand-700/80 dark:text-skybrand-200/80 mt-1.5">Terhubung langsung untuk diskusi &amp; kerja sama.</p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-skybrand-100 dark:border-skybrand-800 flex items-center gap-2">
+            <a href="https://wa.me/6281282977290?text=Assalamu'alaikum%20Adam%20Firmansyah" target="_blank" rel="noopener noreferrer" class="flex-1 py-2 px-3 rounded-xl bg-skybrand-500 hover:bg-skybrand-600 text-white text-xs font-bold text-center transition-colors">
+              Chat WA
+            </a>
+            <button onclick="openConnectModal('whatsapp')" class="py-2 px-3 rounded-xl bg-skybrand-100 dark:bg-skybrand-800 text-skybrand-700 dark:text-skybrand-200 text-xs font-bold" title="Opsi Salin Nomor">
+              <i class="fa-regular fa-copy"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- E-mail -->
+        <div class="surface-card p-6 rounded-3xl flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-skybrand-100 dark:bg-skybrand-800 text-skybrand-600 dark:text-skybrand-300 flex items-center justify-center text-2xl mb-4">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-skybrand-500">E-mail Resmi</span>
+            <h4 class="text-xs sm:text-sm font-extrabold text-skybrand-900 dark:text-white mt-1 break-all">adamfirmansyah060506@gmail.com</h4>
+            <p class="text-xs text-skybrand-700/80 dark:text-skybrand-200/80 mt-1.5">Korespondensi profesional &amp; penawaran proyek.</p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-skybrand-100 dark:border-skybrand-800 flex items-center gap-2">
+            <a href="mailto:adamfirmansyah060506@gmail.com" class="flex-1 py-2 px-3 rounded-xl bg-skybrand-500 hover:bg-skybrand-600 text-white text-xs font-bold text-center transition-colors">
+              Kirim Email
+            </a>
+            <button onclick="openConnectModal('email')" class="py-2 px-3 rounded-xl bg-skybrand-100 dark:bg-skybrand-800 text-skybrand-700 dark:text-skybrand-200 text-xs font-bold" title="Opsi Salin Email">
+              <i class="fa-regular fa-copy"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Instagram -->
+        <div class="surface-card p-6 rounded-3xl flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-skybrand-100 dark:bg-skybrand-800 text-skybrand-600 dark:text-skybrand-300 flex items-center justify-center text-2xl mb-4">
+              <i class="fa-brands fa-instagram"></i>
+            </div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-skybrand-500">Instagram Official</span>
+            <h4 class="text-lg font-extrabold text-skybrand-900 dark:text-white mt-1">@adamperspective_</h4>
+            <p class="text-xs text-skybrand-700/80 dark:text-skybrand-200/80 mt-1.5">Galeri fotografi &amp; portofolio desain grafis.</p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-skybrand-100 dark:border-skybrand-800 flex items-center gap-2">
+            <a href="https://www.instagram.com/adamperspective_/" target="_blank" rel="noopener noreferrer" class="flex-1 py-2 px-3 rounded-xl bg-skybrand-500 hover:bg-skybrand-600 text-white text-xs font-bold text-center transition-colors">
+              Follow IG
+            </a>
+            <button onclick="openConnectModal('instagram')" class="py-2 px-3 rounded-xl bg-skybrand-100 dark:bg-skybrand-800 text-skybrand-700 dark:text-skybrand-200 text-xs font-bold" title="Salin Username IG">
+              <i class="fa-regular fa-copy"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- TikTok -->
+        <div class="surface-card p-6 rounded-3xl flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-skybrand-100 dark:bg-skybrand-800 text-skybrand-600 dark:text-skybrand-300 flex items-center justify-center text-2xl mb-4">
+              <i class="fa-brands fa-tiktok"></i>
+            </div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-skybrand-500">TikTok Official</span>
+            <h4 class="text-lg font-extrabold text-skybrand-900 dark:text-white mt-1">@adamperspective_</h4>
+            <p class="text-xs text-skybrand-700/80 dark:text-skybrand-200/80 mt-1.5">Konten video kreatif &amp; cerita multimedia.</p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-skybrand-100 dark:border-skybrand-800 flex items-center gap-2">
+            <a href="https://www.tiktok.com/@adamperspective_" target="_blank" rel="noopener noreferrer" class="flex-1 py-2 px-3 rounded-xl bg-skybrand-500 hover:bg-skybrand-600 text-white text-xs font-bold text-center transition-colors">
+              Follow TikTok
+            </a>
+            <button onclick="openConnectModal('tiktok')" class="py-2 px-3 rounded-xl bg-skybrand-100 dark:bg-skybrand-800 text-skybrand-700 dark:text-skybrand-200 text-xs font-bold" title="Salin Username TikTok">
+              <i class="fa-regular fa-copy"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 14. KATA-KATA MOTIVASI (BIRU MUDA GRADIENT & PUTIH) -->
+  <!-- ===================================================================== -->
+  <section id="motivasi" class="py-16 sm:py-24 bg-gradient-to-br from-skybrand-500 via-skybrand-400 to-skybrand-600 text-white relative overflow-hidden">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+      <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/20 border border-white/40 text-white text-xs font-bold uppercase tracking-widest mb-6">
+        <i class="fa-solid fa-quote-left"></i>
+        <span>Kata-Kata Motivasi &amp; Prinsip Hidup</span>
+      </span>
+
+      <div class="p-8 sm:p-12 rounded-3xl bg-white/15 backdrop-blur-xl border border-white/30 shadow-xl">
+        <i class="fa-solid fa-quote-right text-3xl sm:text-4xl text-white/50 mb-4 block"></i>
+        <blockquote id="quote-text" class="font-serif italic text-xl sm:text-3xl text-white leading-relaxed transition-opacity duration-300">
+          "Perspektif yang jernih melahirkan karya yang bermakna; sikap yang baik dan disiplin yang konsisten akan membuka pintu kesuksesan di mana pun kita melangkah."
+        </blockquote>
+        <p id="quote-author" class="mt-6 text-sm font-bold tracking-wider uppercase text-skybrand-50">
+          — Adam Firmansyah (@adamperspective_)
+        </p>
+
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
+          <button onclick="nextMotivationQuote()" class="px-5 py-2.5 rounded-xl bg-white hover:bg-skybrand-50 text-skybrand-700 font-bold text-xs sm:text-sm shadow-md transition-all flex items-center gap-2">
+            <i class="fa-solid fa-arrows-rotate"></i>
+            <span>Ganti Kutipan Motivasi</span>
+          </button>
+          <button onclick="copyCurrentQuote()" class="px-5 py-2.5 rounded-xl bg-skybrand-700/40 hover:bg-skybrand-700/60 text-white font-bold text-xs sm:text-sm border border-white/30 transition-all flex items-center gap-2">
+            <i class="fa-regular fa-copy"></i>
+            <span>Salin Kutipan</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 9. FITUR KRITIK, SARAN, MASUKAN & APRESIASI -->
+  <!-- ===================================================================== -->
+  <section id="apresiasi" class="py-16 sm:py-24 bg-skybrand-50/70 dark:bg-skybrand-950 border-t border-skybrand-100 dark:border-skybrand-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="inline-block px-3 py-1 rounded-full bg-white dark:bg-skybrand-900 text-skybrand-600 dark:text-skybrand-300 border border-skybrand-200 dark:border-skybrand-700 text-xs font-bold uppercase tracking-widest">
+          Ruang Interaksi Pengunjung
+        </span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-skybrand-900 dark:text-white mt-3">
+          Kritik, Saran, Masukan &amp; Apresiasi
+        </h2>
+        <p class="text-sm sm:text-base text-skybrand-700/85 dark:text-skybrand-200/80 mt-3">
+          Sampaikan apresiasi, saran membangun, atau masukan kolaborasi Anda secara langsung di dinding interaksi ini.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- Left: Feedback Form -->
+        <div class="lg:col-span-5 surface-card p-6 sm:p-8 rounded-3xl shadow-xs">
+          <h3 class="text-lg font-bold text-skybrand-900 dark:text-white mb-5 flex items-center gap-2">
+            <i class="fa-solid fa-pen-to-square text-skybrand-500"></i>
+            <span>Kirim Pesan &amp; Apresiasi</span>
+          </h3>
+
+          <form id="feedback-form" class="space-y-4">
+            <!-- Category Selector -->
+            <div>
+              <label class="block text-xs font-bold text-skybrand-800 dark:text-skybrand-200 mb-2">Kategori Pesan</label>
+              <div class="grid grid-cols-3 gap-2" id="feedback-category-group">
+                <button type="button" data-cat="Apresiasi" class="fb-cat-btn active py-2 px-2 rounded-xl text-xs font-bold bg-skybrand-500 text-white transition-all">Apresiasi</button>
+                <button type="button" data-cat="Kritik & Saran" class="fb-cat-btn py-2 px-2 rounded-xl text-xs font-bold bg-skybrand-100 dark:bg-skybrand-900 text-skybrand-700 dark:text-skybrand-200 transition-all">Kritik &amp; Saran</button>
+                <button type="button" data-cat="Masukan Kolaborasi" class="fb-cat-btn py-2 px-2 rounded-xl text-xs font-bold bg-skybrand-100 dark:bg-skybrand-900 text-skybrand-700 dark:text-skybrand-200 transition-all">Masukan</button>
+              </div>
+            </div>
+
+            <!-- Sender Name -->
+            <div>
+              <label for="fb-name" class="block text-xs font-bold text-skybrand-800 dark:text-skybrand-200 mb-1.5">Nama Pengirim</label>
+              <input type="text" id="fb-name" required placeholder="Contoh: Budi Santoso / @username" class="w-full px-4 py-2.5 rounded-xl bg-white dark:bg-skybrand-900 border border-skybrand-200 dark:border-skybrand-700 text-sm text-skybrand-900 dark:text-white focus:outline-none focus:border-skybrand-500" />
+            </div>
+
+            <!-- Message Body -->
+            <div>
+              <label for="fb-message" class="block text-xs font-bold text-skybrand-800 dark:text-skybrand-200 mb-1.5">Isi Kritik, Saran, Masukan atau Apresiasi</label>
+              <textarea id="fb-message" rows="4" required placeholder="Tuliskan pesan, kesan, atau saran Anda di sini..." class="w-full px-4 py-2.5 rounded-xl bg-white dark:bg-skybrand-900 border border-skybrand-200 dark:border-skybrand-700 text-sm text-skybrand-900 dark:text-white focus:outline-none focus:border-skybrand-500"></textarea>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="pt-2 space-y-2.5">
+              <button type="submit" class="w-full py-3 rounded-xl bg-skybrand-500 hover:bg-skybrand-600 text-white font-bold text-sm shadow-md shadow-skybrand-500/20 transition-all flex items-center justify-center gap-2">
+                <i class="fa-solid fa-paper-plane"></i>
+                <span>Tampilkan di Dinding Apresiasi</span>
+              </button>
+
+              <div class="grid grid-cols-2 gap-2">
+                <button type="button" onclick="sendFeedbackViaWA()" class="py-2.5 px-3 rounded-xl bg-skybrand-100 hover:bg-skybrand-200 dark:bg-skybrand-900 dark:hover:bg-skybrand-800 text-skybrand-800 dark:text-skybrand-200 text-xs font-bold flex items-center justify-center gap-1.5 transition-colors">
+                  <i class="fa-brands fa-whatsapp text-sm text-skybrand-600"></i>
+                  <span>Kirim ke WA</span>
+                </button>
+                <button type="button" onclick="sendFeedbackViaEmail()" class="py-2.5 px-3 rounded-xl bg-skybrand-100 hover:bg-skybrand-200 dark:bg-skybrand-900 dark:hover:bg-skybrand-800 text-skybrand-800 dark:text-skybrand-200 text-xs font-bold flex items-center justify-center gap-1.5 transition-colors">
+                  <i class="fa-solid fa-envelope text-sm text-skybrand-600"></i>
+                  <span>Kirim ke Email</span>
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <!-- Right: Visitor Appreciation Wall -->
+        <div class="lg:col-span-7 space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-bold text-skybrand-900 dark:text-white flex items-center gap-2">
+              <i class="fa-solid fa-comments text-skybrand-500"></i>
+              <span>Dinding Apresiasi &amp; Masukan Pengunjung</span>
+            </h3>
+            <span id="feedback-count-badge" class="px-3 py-1 rounded-full bg-skybrand-500 text-white text-xs font-bold">
+              3 Pesan
+            </span>
+          </div>
+
+          <div id="feedback-wall" class="space-y-4 max-h-[520px] overflow-y-auto pr-1">
+            <!-- Populated dynamically via JS -->
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER (PURE WHITE & SKY BLUE) -->
+  <!-- ===================================================================== -->
+  <footer class="bg-white dark:bg-skybrand-950 text-skybrand-800 dark:text-skybrand-200 border-t border-skybrand-200 dark:border-skybrand-800 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="text-center md:text-left">
+          <h4 class="font-serif text-xl font-bold text-skybrand-900 dark:text-white">Adam Firmansyah</h4>
+          <p class="text-xs font-bold text-skybrand-500 mt-1">@adamperspective_ • Multimedia &amp; Creative Portfolio</p>
+          <p class="text-xs text-skybrand-700/80 dark:text-skybrand-300/80 mt-1">SMK Informatika CBI • Sukabumi, Jawa Barat</p>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <button onclick="openConnectModal('whatsapp')" aria-label="WhatsApp" class="w-10 h-10 rounded-xl bg-skybrand-100 hover:bg-skybrand-500 text-skybrand-700 hover:text-white dark:bg-skybrand-900 dark:text-skybrand-200 flex items-center justify-center transition-colors">
+            <i class="fa-brands fa-whatsapp"></i>
+          </button>
+          <button onclick="openConnectModal('instagram')" aria-label="Instagram" class="w-10 h-10 rounded-xl bg-skybrand-100 hover:bg-skybrand-500 text-skybrand-700 hover:text-white dark:bg-skybrand-900 dark:text-skybrand-200 flex items-center justify-center transition-colors">
+            <i class="fa-brands fa-instagram"></i>
+          </button>
+          <button onclick="openConnectModal('tiktok')" aria-label="TikTok" class="w-10 h-10 rounded-xl bg-skybrand-100 hover:bg-skybrand-500 text-skybrand-700 hover:text-white dark:bg-skybrand-900 dark:text-skybrand-200 flex items-center justify-center transition-colors">
+            <i class="fa-brands fa-tiktok"></i>
+          </button>
+          <button onclick="openConnectModal('email')" aria-label="Email" class="w-10 h-10 rounded-xl bg-skybrand-100 hover:bg-skybrand-500 text-skybrand-700 hover:text-white dark:bg-skybrand-900 dark:text-skybrand-200 flex items-center justify-center transition-colors">
+            <i class="fa-solid fa-envelope"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-6 border-t border-skybrand-100 dark:border-skybrand-900 text-center text-xs text-skybrand-600 dark:text-skybrand-400">
+        &copy; <span id="current-year"></span> Adam Firmansyah (@adamperspective_). Hak Cipta Dilindungi.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- 3. FLOATING WHATSAPP BUTTON (SKY BLUE & WHITE) -->
+  <!-- ===================================================================== -->
+  <button onclick="openConnectModal('whatsapp')" aria-label="Chat WhatsApp Adam Firmansyah" class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-skybrand-500 hover:bg-skybrand-600 text-white border-2 border-white shadow-xl shadow-skybrand-500/35 flex items-center justify-center text-2xl hover:scale-110 active:scale-95 transition-all">
+    <i class="fa-brands fa-whatsapp"></i>
+  </button>
+
+  <!-- ===================================================================== -->
+  <!-- CERTIFICATE DETAIL MODAL -->
+  <!-- ===================================================================== -->
+  <div id="cert-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-skybrand-950/70 backdrop-blur-sm">
+    <div class="bg-white dark:bg-skybrand-950 border border-skybrand-200 dark:border-skybrand-700 rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl">
+      <div class="px-6 py-4 bg-skybrand-50 dark:bg-skybrand-900 border-b border-skybrand-200 dark:border-skybrand-800 flex items-center justify-between">
+        <span id="modal-cert-badge" class="px-3 py-1 rounded-full bg-skybrand-500 text-white text-xs font-bold">
+          Sertifikat Resmi
+        </span>
+        <button onclick="closeCertModal()" class="w-8 h-8 rounded-lg hover:bg-skybrand-200/60 dark:hover:bg-skybrand-800 flex items-center justify-center text-skybrand-700 dark:text-skybrand-200">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+
+      <div class="p-6 sm:p-8 space-y-5 max-h-[82vh] overflow-y-auto">
+        <div id="modal-cert-preview" class="w-full rounded-2xl overflow-hidden border border-skybrand-200 dark:border-skybrand-700 bg-skybrand-50 dark:bg-skybrand-900">
+          <!-- Filled dynamically -->
+        </div>
+
+        <div class="space-y-2">
+          <h3 id="modal-cert-title" class="font-serif text-xl sm:text-2xl font-bold text-skybrand-900 dark:text-white"></h3>
+          <p id="modal-cert-issuer" class="text-sm font-bold text-skybrand-600 dark:text-skybrand-300"></p>
+          <p id="modal-cert-desc" class="text-sm text-skybrand-800/85 dark:text-skybrand-100/85 leading-relaxed pt-1"></p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-xs">
+          <div class="p-3.5 rounded-xl bg-skybrand-50 dark:bg-skybrand-900 border border-skybrand-100 dark:border-skybrand-800">
+            <span class="text-skybrand-600 dark:text-skybrand-300 block font-medium">Nomor Dokumen / Register</span>
+            <strong id="modal-cert-number" class="text-skybrand-900 dark:text-white"></strong>
+          </div>
+          <div class="p-3.5 rounded-xl bg-skybrand-50 dark:bg-skybrand-900 border border-skybrand-100 dark:border-skybrand-800">
+            <span class="text-skybrand-600 dark:text-skybrand-300 block font-medium">Tanggal &amp; Tempat Terbit</span>
+            <strong id="modal-cert-date" class="text-skybrand-900 dark:text-white"></strong>
+          </div>
+        </div>
+
+        <div class="pt-3 flex flex-wrap items-center justify-between gap-3 border-t border-skybrand-100 dark:border-skybrand-800">
+          <button id="modal-upload-cert-btn" class="px-4 py-2.5 rounded-xl bg-skybrand-500 hover:bg-skybrand-600 text-white font-bold text-xs flex items-center gap-2 transition-colors">
+            <i class="fa-solid fa-upload"></i>
+            <span>Unggah Foto Fisik Sertifikat (Auto-Kompres)</span>
+          </button>
+          <button onclick="closeCertModal()" class="px-5 py-2.5 rounded-xl bg-skybrand-100 dark:bg-skybrand-800 text-skybrand-800 dark:text-skybrand-200 font-bold text-xs">
+            Tutup
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- SOCIAL / CONTACT CONNECT FALLBACK MODAL (ANTI-IFRAME BLOCK) -->
+  <!-- ===================================================================== -->
+  <div id="connect-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-skybrand-950/70 backdrop-blur-sm">
+    <div class="bg-white dark:bg-skybrand-950 border border-skybrand-200 dark:border-skybrand-700 rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl space-y-5 text-center">
+      <div class="w-14 h-14 rounded-2xl bg-skybrand-500 text-white flex items-center justify-center text-2xl mx-auto shadow-md">
+        <i id="connect-modal-icon" class="fa-brands fa-whatsapp"></i>
+      </div>
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-skybrand-500" id="connect-modal-platform">WhatsApp Resmi</span>
+        <h3 class="text-xl font-extrabold text-skybrand-900 dark:text-white mt-1" id="connect-modal-handle">081282977290</h3>
+        <p class="text-xs text-skybrand-700/85 dark:text-skybrand-200/80 mt-2 leading-relaxed">
+          Klik tombol <strong>Buka Aplikasi / Tab Baru</strong> di bawah ini, atau gunakan tombol <strong>Salin</strong> jika browser pratinjau menahan pengalihan otomatis.
+        </p>
+      </div>
+      <div class="flex flex-col sm:flex-row gap-2.5 pt-1">
+        <a id="connect-modal-link" href="#" target="_blank" rel="noopener noreferrer" class="flex-1 py-3 px-4 rounded-xl bg-skybrand-500 hover:bg-skybrand-600 text-white text-xs font-bold flex items-center justify-center gap-2 transition-colors">
+          <span>Buka Tab Baru</span>
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+        <button id="connect-modal-copy" class="py-3 px-4 rounded-xl bg-skybrand-100 hover:bg-skybrand-200 dark:bg-skybrand-900 text-skybrand-800 dark:text-skybrand-200 text-xs font-bold flex items-center justify-center gap-2 transition-colors">
+          <i class="fa-regular fa-copy"></i>
+          <span>Salin</span>
+        </button>
+      </div>
+      <button onclick="closeConnectModal()" class="text-xs font-bold text-skybrand-500 hover:underline pt-1">
+        Tutup Jendela
+      </button>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT APPLICATION LOGIC -->
+  <!-- ===================================================================== -->
+  <script>
+    // -----------------------------------------------------------------------
+    // 1. DATA DEFINITIONS (8 SKILLS, 10 CERTIFICATES, QUOTES, FEEDBACK)
+    // -----------------------------------------------------------------------
+    const skillsData = [
+      {
+        name: "Basic Fotografi",
+        category: "Visual & Kamera",
+        level: 90,
+        icon: "fa-camera-retro",
+        desc: "Penguasaan komposisi sudut pandang (@adamperspective_), pencahayaan, dan dokumentasi acara."
+      },
+      {
+        name: "Microsoft Office",
+        category: "Produktivitas Digital",
+        level: 92,
+        icon: "fa-file-word",
+        desc: "Terampil mengolah dokumen laporan (Word), data administrasi (Excel), dan presentasi (PowerPoint)."
+      },
+      {
+        name: "Graphic Designer",
+        category: "Multimedia Kreatif",
+        level: 95,
+        icon: "fa-pen-nib",
+        desc: "Tersertifikasi Sangat Kompeten dalam perancangan identitas visual, poster, dan konten media sosial."
+      },
+      {
+        name: "Basic Ilmu Beladiri",
+        category: "Disiplin & Karakter",
+        level: 88,
+        icon: "fa-hand-fist",
+        desc: "Pemegang Sabuk Kuning (Wira Putra) Keluarga Besar Padjadjaran Cimande dengan disiplin mental kuat."
+      },
+      {
+        name: "Administrasi & Presentasi",
+        category: "Manajerial",
+        level: 90,
+        icon: "fa-chart-pie",
+        desc: "Pengelolaan arsip kepanitiaan, penyusunan dokumen kegiatan, serta penyampaian materi terstruktur."
+      },
+      {
+        name: "Public Speaking",
+        category: "Komunikasi Publik",
+        level: 89,
+        icon: "fa-microphone-lines",
+        desc: "Percaya diri berbicara di depan audiens, memandu acara, dan mempresentasikan ide secara persuasif."
+      },
+      {
+        name: "Team Work",
+        category: "Kolaborasi",
+        level: 95,
+        icon: "fa-people-group",
+        desc: "Teruji selama 6 tahun berorganisasi dalam berkoordinasi lintas divisi untuk mencapai target bersama."
+      },
+      {
+        name: "Good Attitude",
+        category: "Etika Profesional",
+        level: 98,
+        icon: "fa-heart-circle-check",
+        desc: "Menjunjung tinggi sopan santun, integritas, tanggung jawab, dan etos kerja positif di setiap situasi."
+      }
+    ];
+
+    const certificatesData = [
+      {
+        id: "cert-1",
+        category: "kompetensi",
+        badge: "Juara Umum UJIKOM",
+        predicate: "JUARA UMUM",
+        title: "Juara Umum Uji Kompetensi Keahlian (UJIKOM) Rekayasa Perangkat Lunak",
+        issuer: "SMK Informatika CBI",
+        number: "UJIKOM-2023/2024",
+        date: "Sukabumi, 01 Juni 2024",
+        desc: "Penghargaan prestasi sebagai Juara Umum pada Uji Kompetensi Keahlian (UJIKOM) SMK Informatika CBI Tahun Pelajaran 2023-2024."
+      },
+      {
+        id: "cert-2",
+        category: "kompetensi",
+        badge: "Sertifikasi Kompetensi",
+        predicate: "SANGAT KOMPETEN",
+        title: "Sertifikat Uji Kompetensi — Bidang Multimedia / Desain Grafis (Graphic Designer)",
+        issuer: "PT. Suka Teknologi Global & SMK Informatika CBI",
+        number: "No: 189/B-1/PT.STG/III/2024",
+        date: "Sukabumi, 23 Maret 2024",
+        desc: "Dinyatakan SANGAT KOMPETEN pada Kompetensi Keahlian Multimedia dengan judul penugasan Desain Grafis (Graphic Designer). Berlaku selama 3 tahun."
+      },
+      {
+        id: "cert-3",
+        image: "assets/sertifikat-sidang-pkl-smk-cbi.jpg",
+        category: "pkl",
+        badge: "Ujian Sidang PKL",
+        predicate: "SANGAT MEMUASKAN",
+        title: "Sertifikat Ujian Sidang Praktek Kerja Lapangan (PKL)",
+        issuer: "Yayasan Jampang Pratama — SMK Informatika CBI",
+        number: "Nomor: 725/SMK-CBI/G/V/2023",
+        date: "Sukabumi, Mei 2023",
+        desc: "Telah menyelesaikan Ujian Sidang Praktek Kerja Lapangan (PKL) Tahun Pelajaran 2022/2023 dengan predikat SANGAT MEMUASKAN."
+      },
+      {
+        id: "cert-4",
+        image: "assets/sertifikat-pkl-net-fotografi.jpg",
+        category: "pkl",
+        badge: "PKL Industri",
+        predicate: "SANGAT BAIK",
+        title: "Sertifikat Praktek Kerja Lapangan (PKL) — NET FOTOGRAFI",
+        issuer: "NET FOTOGRAFI Sukabumi",
+        number: "PKL-NETFOTOGRAFI/II/2023",
+        date: "Sukabumi, Februari 2023",
+        desc: "Telah melaksanakan Praktek Kerja Lapangan (PKL) di NET FOTOGRAFI selama dua bulan dengan hasil penilaian 'SANGAT BAIK'."
+      },
+      {
+        id: "cert-5",
+        image: "assets/workshop-sukarobot-academy.jpg",
+        category: "pkl",
+        badge: "Workshop Dunia Kerja",
+        predicate: "PESERTA AKTIF",
+        title: "Sertifikat Workshop Dunia Kerja — LPK Sukarobot Academy / KEMNAKER",
+        issuer: "Lembaga Pelatihan Kerja Sukarobot Academy & KEMNAKER",
+        number: "No: 165/B-01/LPK-SR/III/2024",
+        date: "Sukabumi, 07 Maret 2024",
+        desc: "Sertifikat sebagai peserta dalam kegiatan Workshop Dunia Kerja yang diselenggarakan oleh LPK Sukarobot Academy."
+      },
+      {
+        id: "cert-6",
+        image: "assets/sertifikat-uji-komprehensif-smk-cbi.jpg",
+        category: "pkl",
+        badge: "Uji Komprehensif",
+        predicate: "SANGAT MEMUASKAN",
+        title: "Sertifikat Uji Komprehensif Workshop",
+        issuer: "Yayasan Jampang Pratama — SMK Informatika CBI",
+        number: "Nomor: 725/SMK-CBI/G/V/2023",
+        date: "20 – 22 Desember 2022",
+        desc: "Telah menyelesaikan Uji Komprehensif Workshop Tahun Pelajaran 2022/2023 dengan predikat SANGAT MEMUASKAN."
+      },
+      {
+        id: "cert-7",
+        image: "assets/webinar-future-of-work.jpg",
+        category: "webinar",
+        badge: "Webinar Karier",
+        predicate: "PARTICIPATION",
+        title: "Certificate of Participation Webinar 'The Future of Work: Proven Strategies to Navigate the Modern Career'",
+        issuer: "GITS.ID & SMK Informatika CBI",
+        number: "GITS-WEBINAR/06-03-2024",
+        date: "Bandung, 6 Maret 2024",
+        desc: "Berhasil mengikuti webinar nasional mengenai strategi teruji dalam menavigasi karier modern di era digital."
+      },
+      {
+        id: "cert-8",
+        image: "assets/webinar-fundamental-graphic-design.jpg",
+        category: "webinar",
+        badge: "Webinar Desain Grafis",
+        predicate: "PARTICIPATION",
+        title: "Certificate of Participation Webinar 'Fundamental Graphic Design: Building Your Foundation of Creativity'",
+        issuer: "GITS.ID & SMK Informatika CBI",
+        number: "GITS-WEBINAR/05-03-2024",
+        date: "Bandung, 5 Maret 2024",
+        desc: "Berhasil mengikuti webinar fundamental desain grafis dalam membangun fondasi kreativitas visual."
+      },
+      {
+        id: "cert-9",
+        image: "assets/sertifikat-festond-2023.jpg",
+        category: "webinar",
+        badge: "Apresiasi Event",
+        predicate: "APPRECIATION",
+        title: "Certificate Festival on December (FESTOND) 2023",
+        issuer: "SMK Informatika CBI",
+        number: "FESTOND-2023/SMK-CBI",
+        date: "Desember 2023",
+        desc: "Sertifikat apresiasi dan pengakuan atas partisipasi yang menginspirasi dalam acara Festival on December (FESTOND) 2023."
+      },
+      {
+        id: "cert-10",
+        image: "assets/ijazah-padjadjaran-cimande.jpg",
+        category: "webinar",
+        badge: "Ijazah Beladiri",
+        predicate: "SABUK KUNING • WIRA PUTRA",
+        title: "Ijazah Ujian Kenaikan Tingkat Sabuk Ke-50 (Sabuk Kuning — Predikat Wira Putra)",
+        issuer: "Keluarga Besar Padjadjaran Cimande",
+        number: "No: 250/UKTS.KBPC/50/XII/2018",
+        date: "Bogor, 25 Desember 2018",
+        desc: "Dinyatakan LULUS / SUCCESS dalam menempuh ujian wajib Keluarga Besar Padjadjaran Cimande Cabang Sukabumi dan menyandang Sabuk Kuning predikat Wira Putra."
+      }
+    ];
+
+    const motivationQuotes = [
+      {
+        text: "Perspektif yang jernih melahirkan karya yang bermakna; sikap yang baik dan disiplin yang konsisten akan membuka pintu kesuksesan di mana pun kita melangkah.",
+        author: "Adam Firmansyah (@adamperspective_)"
+      },
+      {
+        text: "Keahlian teknis dapat dipelajari dalam hitungan bulan, tetapi karakter, integritas, dan 'good attitude' dibangun melalui komitmen setiap hari.",
+        author: "Prinsip Kerja Adam Firmansyah"
+      },
+      {
+        text: "Seperti lensa kamera yang membutuhkan fokus untuk menangkap keindahan, hidup pun membutuhkan tujuan yang jelas agar setiap langkah menghasilkan prestasi.",
+        author: "Adam Perspective"
+      },
+      {
+        text: "Enam tahun berorganisasi mengajarkan satu hal penting: karya besar tidak pernah lahir dari ego pribadi, melainkan dari kolaborasi tim yang saling menguatkan.",
+        author: "Catatan Organisasi Adam Firmansyah"
+      }
+    ];
+
+    const defaultFeedbacks = [
+      {
+        id: 1,
+        name: "Rekan Alumni SMK Informatika CBI",
+        category: "Apresiasi",
+        message: "Bangga dengan pencapaian Adam sebagai Juara Umum UJIKOM! Karya desain dan dokumentasi fotonya selalu rapi dan berkarakter.",
+        date: "2 hari yang lalu"
+      },
+      {
+        id: 2,
+        name: "Panitia FESTOND",
+        category: "Apresiasi",
+        message: "Terima kasih atas dedikasi dan kerja sama timnya selama acara berlangsung. Komunikasi publik dan tanggung jawabnya luar biasa.",
+        date: "1 minggu yang lalu"
+      },
+      {
+        id: 3,
+        name: "Pengunjung Portofolio",
+        category: "Kritik & Saran",
+        message: "Tampilan portofolio biru muda dan putihnya sangat bersih dan nyaman dibaca! Terus berkarya di @adamperspective_.",
+        date: "Baru saja"
+      }
+    ];
+
+    // -----------------------------------------------------------------------
+    // 2. THEME TOGGLE (DEFAULT: LIGHT WHITE & SKY BLUE)
+    // -----------------------------------------------------------------------
+    const htmlEl = document.documentElement;
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+    const themeLabel = document.getElementById('theme-label');
+
+    function applyTheme(theme) {
+      if (theme === 'dark') {
+        htmlEl.classList.add('dark');
+        themeIcon.className = 'fa-solid fa-sun text-sm text-skybrand-300';
+        themeLabel.textContent = 'Mode Terang';
+      } else {
+        htmlEl.classList.remove('dark');
+        themeIcon.className = 'fa-solid fa-moon text-sm text-skybrand-600';
+        themeLabel.textContent = 'Mode Gelap';
+      }
+      localStorage.setItem('adam_sky_theme', theme);
+    }
+
+    // Default to Light (White & Sky Blue) unless user explicitly saved 'dark'
+    const savedTheme = localStorage.getItem('adam_sky_theme') || 'light';
+    applyTheme(savedTheme);
+
+    themeToggleBtn.addEventListener('click', () => {
+      const nextTheme = htmlEl.classList.contains('dark') ? 'light' : 'dark';
+      applyTheme(nextTheme);
+      showToast(`Tampilan beralih ke ${nextTheme === 'dark' ? 'Mode Gelap' : 'Mode Terang (Putih & Biru Muda)'}`);
+    });
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // -----------------------------------------------------------------------
+    // 3. TOAST & CLIPBOARD HELPERS
+    // -----------------------------------------------------------------------
+    function showToast(message) {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      toast.className = 'pointer-events-auto flex items-center gap-3 px-4 py-3 rounded-2xl bg-skybrand-900 text-white text-xs sm:text-sm font-semibold shadow-xl border border-skybrand-400/40 transition-all duration-300';
+      toast.innerHTML = `<i class="fa-solid fa-circle-check text-skybrand-300 text-base"></i><span>${message}</span>`;
+      container.appendChild(toast);
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(-10px)';
+        setTimeout(() => toast.remove(), 300);
+      }, 3200);
+    }
+
+    function copyToClipboard(text, successMsg) {
+      const tempInput = document.createElement('textarea');
+      tempInput.value = text;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+      showToast(successMsg);
+    }
+
+    // -----------------------------------------------------------------------
+    // 4. HTML5 CANVAS AUTO-COMPRESSION (~150KB) FOR PHOTOS & CERTIFICATES
+    // -----------------------------------------------------------------------
+    function compressImageFile(file, maxWidth = 1100, quality = 0.76) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = (event) => {
+          const img = new Image();
+          img.onload = () => {
+            const canvas = document.createElement('canvas');
+            let width = img.width;
+            let height = img.height;
+
+            if (width > maxWidth) {
+              height = Math.round((height * maxWidth) / width);
+              width = maxWidth;
+            }
+
+            canvas.width = width;
+            canvas.height = height;
+            const ctx = canvas.getContext('2d');
+            ctx.fillStyle = '#FFFFFF';
+            ctx.fillRect(0, 0, width, height);
+            ctx.drawImage(img, 0, 0, width, height);
+
+            const compressedDataUrl = canvas.toDataURL('image/jpeg', quality);
+            resolve(compressedDataUrl);
+          };
+          img.onerror = reject;
+          img.src = event.target.result;
+        };
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    // Personal Photo Upload
+    const profileInput = document.getElementById('profile-photo-input');
+    function triggerProfileUpload() {
+      profileInput.click();
+    }
+
+    function renderSavedProfilePhoto() {
+      const savedImg = localStorage.getItem('adam_personal_photo_v2');
+      const photoSrc = savedImg || 'assets/foto-profil-adam.jpg';
+      const imgTag = `<img src="${photoSrc}" alt="Foto profil Adam Firmansyah" class="w-full h-full object-cover object-top" />`;
+      document.getElementById('hero-photo-container').innerHTML = imgTag;
+      document.getElementById('about-photo-container').innerHTML = imgTag;
+    }
+
+    profileInput.addEventListener('change', async (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      try {
+        const compressed = await compressImageFile(file, 900, 0.8);
+        localStorage.setItem('adam_personal_photo_v2', compressed);
+        renderSavedProfilePhoto();
+        showToast('Foto pribadi berhasil dikompres & disimpan!');
+      } catch (err) {
+        showToast('Gagal memproses foto pribadi.');
+      }
+      e.target.value = '';
+    });
+
+    // -----------------------------------------------------------------------
+    // 5. RENDER 8 SKILLS CARDS
+    // -----------------------------------------------------------------------
+    function renderSkills() {
+      const grid = document.getElementById('skills-grid');
+      grid.innerHTML = skillsData.map(skill => `
+        <div class="surface-card p-6 rounded-3xl shadow-xs hover:shadow-md hover:-translate-y-1 transition-all flex flex-col justify-between group">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-12 h-12 rounded-2xl bg-skybrand-500 text-white flex items-center justify-center text-xl shadow-sm group-hover:scale-110 transition-transform">
+                <i class="fa-solid ${skill.icon}"></i>
+              </div>
+              <span class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-skybrand-100 dark:bg-skybrand-800 text-skybrand-700 dark:text-skybrand-200">
+                ${skill.category}
+              </span>
+            </div>
+            <h3 class="text-lg font-bold text-skybrand-900 dark:text-white">${skill.name}</h3>
+            <p class="text-xs text-skybrand-700/85 dark:text-skybrand-200/80 mt-2 leading-relaxed">
+              ${skill.desc}
+            </p>
+          </div>
+          <div class="mt-5 pt-3 border-t border-skybrand-100 dark:border-skybrand-800">
+            <div class="flex items-center justify-between text-xs font-bold mb-1.5">
+              <span class="text-skybrand-600 dark:text-skybrand-300">Kompetensi</span>
+              <span class="text-skybrand-900 dark:text-white">${skill.level}%</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-skybrand-100 dark:bg-skybrand-900 overflow-hidden">
+              <div class="h-full rounded-full bg-gradient-to-r from-skybrand-400 to-skybrand-600" style="width: ${skill.level}%"></div>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // -----------------------------------------------------------------------
+    // 6. RENDER 10 CERTIFICATES GALLERY & DIRECT AUTO-COMPRESS UPLOAD
+    // -----------------------------------------------------------------------
+    let currentCertFilter = 'all';
+    let activeCertIdForUpload = null;
+    const certPhotoInput = document.getElementById('cert-photo-input');
+
+    function getUploadedCertImage(certId) {
+      return localStorage.getItem(`adam_cert_v2_${certId}`);
+    }
+
+    function triggerDirectCertUpload(event, certId) {
+      event.stopPropagation();
+      activeCertIdForUpload = certId;
+      certPhotoInput.click();
+    }
+
+    function renderCertificates() {
+      const grid = document.getElementById('certificates-grid');
+      const filtered = currentCertFilter === 'all'
+        ? certificatesData
+        : certificatesData.filter(c => c.category === currentCertFilter);
+
+      grid.innerHTML = filtered.map(cert => {
+        const uploadedImg = getUploadedCertImage(cert.id) || cert.image;
+        return `
+          <div onclick="openCertModal('${cert.id}')" class="cursor-pointer group surface-card rounded-3xl overflow-hidden shadow-xs hover:shadow-lg hover:-translate-y-1 transition-all flex flex-col justify-between">
+            <div>
+              <!-- Sky Blue & White Certificate Header / Uploaded Preview -->
+              <div class="h-44 relative overflow-hidden bg-gradient-to-br from-skybrand-400 via-skybrand-500 to-skybrand-600 p-5 flex flex-col justify-between text-white">
+                ${uploadedImg ? `
+                  <img src="${uploadedImg}" alt="${cert.title}" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                  <div class="absolute inset-0 bg-gradient-to-t from-skybrand-950/85 via-skybrand-900/35 to-transparent"></div>
+                ` : ''}
+                <div class="relative z-10 flex items-center justify-between gap-2">
+                  <span class="px-3 py-1 rounded-full bg-white text-skybrand-700 text-[11px] font-extrabold tracking-wide shadow-xs">
+                    ${cert.badge}
+                  </span>
+                  <span class="w-8 h-8 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center text-white text-xs border border-white/30">
+                    <i class="fa-solid fa-award"></i>
+                  </span>
+                </div>
+                <div class="relative z-10">
+                  <p class="text-[11px] uppercase tracking-widest text-skybrand-100 font-extrabold">${cert.predicate}</p>
+                  <p class="font-serif font-bold text-base leading-snug line-clamp-2 mt-0.5 text-white">${cert.title}</p>
+                </div>
+              </div>
+
+              <!-- Card Details -->
+              <div class="p-5 space-y-2">
+                <p class="text-xs font-bold text-skybrand-600 dark:text-skybrand-300 flex items-center gap-1.5">
+                  <i class="fa-solid fa-building-columns"></i>
+                  <span>${cert.issuer}</span>
+                </p>
+                <p class="text-xs text-skybrand-800/85 dark:text-skybrand-200/80 line-clamp-2 leading-relaxed">
+                  ${cert.desc}
+                </p>
+              </div>
+            </div>
+
+            <!-- Card Footer with Direct Upload Button -->
+            <div class="px-5 py-3.5 bg-skybrand-50/90 dark:bg-skybrand-900/70 border-t border-skybrand-100 dark:border-skybrand-800 flex items-center justify-between gap-2 text-[11px]">
+              <span class="text-skybrand-700 dark:text-skybrand-300 font-semibold truncate">
+                <i class="fa-regular fa-calendar mr-1"></i>${cert.date}
+              </span>
+              <button onclick="triggerDirectCertUpload(event, '${cert.id}')" class="shrink-0 px-3 py-1.5 rounded-lg bg-white hover:bg-skybrand-500 text-skybrand-700 hover:text-white dark:bg-skybrand-800 dark:text-skybrand-200 dark:hover:bg-skybrand-500 border border-skybrand-200 dark:border-skybrand-700 font-bold transition-colors flex items-center gap-1.5">
+                <i class="fa-solid fa-upload"></i>
+                <span>${uploadedImg ? 'Ganti Foto' : 'Unggah Foto'}</span>
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // Filter Buttons
+    document.querySelectorAll('.cert-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.cert-filter-btn').forEach(b => {
+          b.className = 'cert-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-skybrand-900 text-skybrand-700 dark:text-skybrand-200 border border-skybrand-200 dark:border-skybrand-700 hover:bg-skybrand-100 transition-all';
+        });
+        btn.className = 'cert-filter-btn active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-skybrand-500 text-white shadow-sm transition-all';
+        currentCertFilter = btn.dataset.filter;
+        renderCertificates();
+      });
+    });
+
+    function openCertModal(certId) {
+      const cert = certificatesData.find(c => c.id === certId);
+      if (!cert) return;
+      activeCertIdForUpload = certId;
+
+      document.getElementById('modal-cert-badge').textContent = cert.badge;
+      document.getElementById('modal-cert-title').textContent = cert.title;
+      document.getElementById('modal-cert-issuer').textContent = cert.issuer;
+      document.getElementById('modal-cert-desc').textContent = cert.desc;
+      document.getElementById('modal-cert-number').textContent = cert.number;
+      document.getElementById('modal-cert-date').textContent = cert.date;
+
+      const uploadedImg = getUploadedCertImage(certId) || cert.image;
+      const previewEl = document.getElementById('modal-cert-preview');
+
+      if (uploadedImg) {
+        previewEl.innerHTML = `<img src="${uploadedImg}" alt="${cert.title}" class="w-full max-h-96 object-contain mx-auto bg-white dark:bg-skybrand-950" />`;
+      } else {
+        previewEl.innerHTML = `
+          <div class="p-6 sm:p-8 bg-gradient-to-br from-skybrand-400 via-skybrand-500 to-skybrand-600 text-white text-center space-y-3 relative">
+            <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-white text-skybrand-600 text-xl shadow-sm">
+              <i class="fa-solid fa-medal"></i>
+            </div>
+            <p class="text-[11px] uppercase tracking-[0.2em] text-skybrand-100 font-bold">${cert.issuer}</p>
+            <h4 class="font-serif text-xl sm:text-2xl font-bold text-white">SERTIFIKAT / PIAGAM RESMI</h4>
+            <p class="text-xs text-skybrand-50">Diberikan kepada:</p>
+            <p class="font-serif text-2xl sm:text-3xl font-bold text-white tracking-wide">ADAM FIRMANSYAH</p>
+            <div class="inline-block px-4 py-1.5 rounded-full bg-white text-skybrand-700 text-xs font-extrabold tracking-wider">
+              Predikat: ${cert.predicate}
+            </div>
+            <p class="text-[11px] text-skybrand-100 pt-2 font-semibold">${cert.number} • ${cert.date}</p>
+          </div>
+        `;
+      }
+
+      document.getElementById('modal-upload-cert-btn').onclick = () => certPhotoInput.click();
+      const modal = document.getElementById('cert-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeCertModal() {
+      const modal = document.getElementById('cert-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    certPhotoInput.addEventListener('change', async (e) => {
+      const file = e.target.files[0];
+      if (!file || !activeCertIdForUpload) return;
+      try {
+        const compressed = await compressImageFile(file, 1100, 0.75);
+        localStorage.setItem(`adam_cert_v2_${activeCertIdForUpload}`, compressed);
+        renderCertificates();
+        if (!document.getElementById('cert-modal').classList.contains('hidden')) {
+          openCertModal(activeCertIdForUpload);
+        }
+        showToast('Foto sertifikat berhasil dikompres (~150 KB) dan disimpan!');
+      } catch (err) {
+        showToast('Gagal menyimpan gambar sertifikat.');
+      }
+      e.target.value = '';
+    });
+
+    // -----------------------------------------------------------------------
+    // 7. SOCIAL CONNECT MODAL (FALLBACK FOR SANDBOXED IFRAME)
+    // -----------------------------------------------------------------------
+    const connectPlatforms = {
+      whatsapp: {
+        platform: 'WhatsApp Resmi',
+        handle: '081282977290',
+        copyValue: '081282977290',
+        url: 'https://wa.me/6281282977290?text=Assalamu\'alaikum%20Adam%20Firmansyah,%20saya%20mengunjungi%20website%20portofolio%20Anda.',
+        icon: 'fa-brands fa-whatsapp'
+      },
+      instagram: {
+        platform: 'Instagram Official',
+        handle: '@adamperspective_',
+        copyValue: '@adamperspective_',
+        url: 'https://www.instagram.com/adamperspective_/',
+        icon: 'fa-brands fa-instagram'
+      },
+      tiktok: {
+        platform: 'TikTok Official',
+        handle: '@adamperspective_',
+        copyValue: '@adamperspective_',
+        url: 'https://www.tiktok.com/@adamperspective_',
+        icon: 'fa-brands fa-tiktok'
+      },
+      email: {
+        platform: 'E-mail Resmi',
+        handle: 'adamfirmansyah060506@gmail.com',
+        copyValue: 'adamfirmansyah060506@gmail.com',
+        url: 'mailto:adamfirmansyah060506@gmail.com',
+        icon: 'fa-solid fa-envelope'
+      }
+    };
+
+    function openConnectModal(key) {
+      const data = connectPlatforms[key];
+      if (!data) return;
+      document.getElementById('connect-modal-icon').className = data.icon;
+      document.getElementById('connect-modal-platform').textContent = data.platform;
+      document.getElementById('connect-modal-handle').textContent = data.handle;
+      document.getElementById('connect-modal-link').href = data.url;
+      document.getElementById('connect-modal-copy').onclick = () => {
+        copyToClipboard(data.copyValue, `${data.platform} (${data.copyValue}) berhasil disalin!`);
+      };
+      const modal = document.getElementById('connect-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeConnectModal() {
+      const modal = document.getElementById('connect-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // -----------------------------------------------------------------------
+    // 8. MOTIVATION QUOTES INTERACTION
+    // -----------------------------------------------------------------------
+    let quoteIndex = 0;
+    function nextMotivationQuote() {
+      quoteIndex = (quoteIndex + 1) % motivationQuotes.length;
+      const qText = document.getElementById('quote-text');
+      const qAuthor = document.getElementById('quote-author');
+      qText.style.opacity = '0';
+      setTimeout(() => {
+        qText.textContent = `"${motivationQuotes[quoteIndex].text}"`;
+        qAuthor.textContent = `— ${motivationQuotes[quoteIndex].author}`;
+        qText.style.opacity = '1';
+      }, 200);
+    }
+
+    function copyCurrentQuote() {
+      const current = motivationQuotes[quoteIndex];
+      copyToClipboard(`"${current.text}" — ${current.author}`, 'Kata-kata motivasi berhasil disalin!');
+    }
+
+    // -----------------------------------------------------------------------
+    // 9. KRITIK, SARAN, MASUKAN & APRESIASI WALL
+    // -----------------------------------------------------------------------
+    let selectedFeedbackCategory = 'Apresiasi';
+
+    document.querySelectorAll('.fb-cat-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.fb-cat-btn').forEach(b => {
+          b.className = 'fb-cat-btn py-2 px-2 rounded-xl text-xs font-bold bg-skybrand-100 dark:bg-skybrand-900 text-skybrand-700 dark:text-skybrand-200 transition-all';
+        });
+        btn.className = 'fb-cat-btn active py-2 px-2 rounded-xl text-xs font-bold bg-skybrand-500 text-white transition-all';
+        selectedFeedbackCategory = btn.dataset.cat;
+      });
+    });
+
+    function getStoredFeedbacks() {
+      const stored = localStorage.getItem('adam_sky_feedbacks');
+      return stored ? JSON.parse(stored) : defaultFeedbacks;
+    }
+
+    function renderFeedbackWall() {
+      const list = getStoredFeedbacks();
+      const wall = document.getElementById('feedback-wall');
+      document.getElementById('feedback-count-badge').textContent = `${list.length} Pesan`;
+
+      wall.innerHTML = list.map(item => `
+        <div class="surface-card p-5 rounded-2xl shadow-xs space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-full bg-skybrand-500 text-white font-bold text-xs flex items-center justify-center">
+                ${item.name.charAt(0).toUpperCase()}
+              </div>
+              <div>
+                <h4 class="text-sm font-bold text-skybrand-900 dark:text-white">${item.name}</h4>
+                <span class="text-[11px] text-skybrand-600 dark:text-skybrand-300">${item.date}</span>
+              </div>
+            </div>
+            <span class="px-3 py-1 rounded-full text-[11px] font-bold bg-skybrand-100 dark:bg-skybrand-800 text-skybrand-700 dark:text-skybrand-200 border border-skybrand-200 dark:border-skybrand-700">
+              ${item.category}
+            </span>
+          </div>
+          <p class="text-xs sm:text-sm text-skybrand-800/90 dark:text-skybrand-100/90 leading-relaxed">
+            "${item.message}"
+          </p>
+        </div>
+      `).join('');
+    }
+
+    document.getElementById('feedback-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('fb-name').value.trim();
+      const message = document.getElementById('fb-message').value.trim();
+      if (!name || !message) return;
+
+      const list = getStoredFeedbacks();
+      list.unshift({
+        id: Date.now(),
+        name,
+        category: selectedFeedbackCategory,
+        message,
+        date: 'Baru saja'
+      });
+
+      localStorage.setItem('adam_sky_feedbacks', JSON.stringify(list));
+      document.getElementById('feedback-form').reset();
+      renderFeedbackWall();
+      showToast(`Terima kasih ${name}! ${selectedFeedbackCategory} Anda telah ditampilkan.`);
+    });
+
+    function sendFeedbackViaWA() {
+      const name = document.getElementById('fb-name').value.trim() || 'Pengunjung Website';
+      const message = document.getElementById('fb-message').value.trim() || 'Salam kenal dan apresiasi untuk portofolio Anda.';
+      const text = `Assalamu'alaikum Adam Firmansyah,%0A%0A*${selectedFeedbackCategory} dari Website Portofolio*%0ANama: ${encodeURIComponent(name)}%0APesan: ${encodeURIComponent(message)}`;
+      window.open(`https://wa.me/6281282977290?text=${text}`, '_blank', 'noopener,noreferrer');
+    }
+
+    function sendFeedbackViaEmail() {
+      const name = document.getElementById('fb-name').value.trim() || 'Pengunjung Website';
+      const message = document.getElementById('fb-message').value.trim() || 'Salam kenal dan apresiasi untuk portofolio Anda.';
+      const subject = encodeURIComponent(`[${selectedFeedbackCategory} Portofolio] dari ${name}`);
+      const body = encodeURIComponent(`Assalamu'alaikum Adam Firmansyah,\n\nKategori: ${selectedFeedbackCategory}\nNama: ${name}\n\nPesan:\n${message}`);
+      window.location.href = `mailto:adamfirmansyah060506@gmail.com?subject=${subject}&body=${body}`;
+    }
+
+    // -----------------------------------------------------------------------
+    // 10. INITIALIZE ON LOAD
+    // -----------------------------------------------------------------------
+    window.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('current-year').textContent = new Date().getFullYear();
+      renderSavedProfilePhoto();
+      renderSkills();
+      renderCertificates();
+      renderFeedbackWall();
+    });
+  </script>
+</body>
+</html>
